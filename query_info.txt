@@ -1,0 +1,9 @@
+QUERY SEQUENCE FACTS
+Source accession: NR_024570.1
+Organism: Escherichia coli strain U 5/41
+Marker: 16S ribosomal RNA
+Query length: 600 bp
+Query region: first 600 bases of the source record
+Ambiguous N bases in this query fragment: 1
+
+The FASTA is a query fragment, not the full 1450 bp NCBI record.

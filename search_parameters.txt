@@ -1,0 +1,32 @@
+PROJECT: Sequence Database Search and Interpretation
+
+QUERY
+- Source accession: NR_024570.1 (query is the first 600 bp fragment)
+- Organism: Escherichia coli strain U 5/41
+- Marker: 16S ribosomal RNA
+- Input file: query_sequence.fasta
+- Query type: Nucleotide
+
+SEARCH TOOL
+- Database search tool: NCBI BLAST
+- Program: Nucleotide BLAST (blastn)
+
+SEARCH SET
+- Database group: rRNA/ITS databases
+- Target database: 16S ribosomal RNA sequences (Bacteria and Archaea), if available
+
+PARAMETERS
+- Expect threshold (E-value): Default
+- Word size: Default
+- Match/mismatch scores: Default
+- Gap costs: Default
+- Low-complexity filtering: Default
+- Organism restriction: None
+
+RECORD AFTER RUNNING
+- Date/time of search: [enter date]
+- BLAST RID / Request ID: [enter if shown]
+- Database name/version shown by NCBI: [copy from results]
+- Any changed parameters: [write them here; otherwise write "None"]
+
+Note: These are the planned settings. Confirm the actual settings displayed on the BLAST results page and update this file if anything differs.

@@ -1,0 +1,11 @@
+NCBI BLAST OUTPUT — TO BE ADDED
+
+This file is a placeholder, not a BLAST result.
+
+After running the query in NCBI BLAST:
+1. Use the Download option on the results page.
+2. Save the full report as text (or copy the report text).
+3. Replace this file with the actual downloaded BLAST output.
+4. Keep the search date and request ID if provided.
+
+Do not submit this placeholder as if it were a completed search report.
