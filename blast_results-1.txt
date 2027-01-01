@@ -1,0 +1,49 @@
+NCBI BLASTN RESULTS — TRANSCRIBED FROM USER-PROVIDED SCREENSHOTS
+================================================================
+
+Search summary
+RID: KCYCWF2K014
+Program: BLASTN
+Query ID: NR_024570.1
+Query description: Escherichia coli strain U 5/41 16S ribosomal RNA
+Query length: 1450 bp
+Database: rRNA_typestrains/16S ribosomal_RNA
+Result list shown: 100 sequences
+
+Top five visible hits
+1. Escherichia coli strain U 5/41 16S ribosomal RNA
+   Query cover: 100%; Percent identity: 100.00%; E-value: 0.0
+   Accession: NR_024570.1
+   Interpretation: Exact self-match to the query/reference sequence.
+
+2. Escherichia fergusonii ATCC 35469 16S ribosomal RNA
+   Query cover: 100%; Percent identity: 99.24%; E-value: 0.0
+   Accession visible as NR_074902... (cropped in screenshot)
+   Interpretation: Very close match with full query coverage.
+
+3. Shigella flexneri ATCC 29903 16S ribosomal RNA
+   Query cover: 99%; Percent identity: 99.24%; E-value: 0.0
+   Accession visible as NR_026331... (cropped in screenshot)
+   Interpretation: Very close match with near-complete query coverage.
+
+4. Escherichia coli strain NBRC 102203 16S ribosomal RNA
+   Query cover: 99%; Percent identity: 99.23%; E-value: 0.0
+   Accession visible as NR_114042... (cropped in screenshot)
+   Interpretation: Very close match; another E. coli strain.
+
+5. Shigella sonnei strain CECT 4887 16S ribosomal RNA
+   Query cover: 99%; Percent identity: 99.10%; E-value: 0.0
+   Accession visible as NR_104826... (cropped in screenshot)
+   Interpretation: Very close match with near-complete query coverage.
+
+Interpretation
+The first hit is the query's own reference record and is an expected exact self-match.
+The other visible hits have 99–100% query coverage and 99.10–99.24% identity.
+All five E-values are displayed as 0.0, indicating highly significant alignments
+at the precision shown by BLAST. High 16S rRNA similarity is useful evidence
+of relatedness, but alone does not definitively establish species identity.
+
+Data-quality note
+Some accession numbers are cut off at the right edge of the screenshot. They
+are marked with an ellipsis rather than guessed. This is a transcription of
+the visible top-five results, not the complete raw BLAST report.

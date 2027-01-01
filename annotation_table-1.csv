@@ -1,0 +1,6 @@
+Rank,BLAST hit description,Organism,Query cover,Percent identity,E-value,Accession (visible portion),Interpretation
+1,Escherichia coli strain U 5/41 16S ribosomal RNA,Escherichia coli,100%,100.00%,0.0,NR_024570.1,Exact self-match to the query/reference sequence
+2,Escherichia fergusonii ATCC 35469 16S ribosomal RNA,Escherichia fergusonii,100%,99.24%,0.0,NR_074902…,Very close match with full query coverage
+3,Shigella flexneri ATCC 29903 16S ribosomal RNA,Shigella flexneri,99%,99.24%,0.0,NR_026331…,Very close match with near-complete query coverage
+4,Escherichia coli strain NBRC 102203 16S ribosomal RNA,Escherichia coli,99%,99.23%,0.0,NR_114042…,Very close match; another E. coli strain
+5,Shigella sonnei strain CECT 4887 16S ribosomal RNA,Shigella sonnei,99%,99.10%,0.0,NR_104826…,Very close match with near-complete query coverage
